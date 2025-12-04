@@ -60,7 +60,7 @@ class GeminiVisionService
         service: 'generative-language-api',
         api_key: @api_key
       },
-      options: { model: 'gemini-2.0-flash-exp', server_sent_events: true }
+      options: { model: 'gemini-1.5-flash', server_sent_events: true }
     )
 
     # Read and encode the image
